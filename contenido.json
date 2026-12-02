@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-11-30 23:49 UTC",
+  "actualizado": "2026-12-02 08:21 UTC",
   "ticker": [
-    "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
-    "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
     "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
-    "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
-    "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
-    "El primer banner de internet (1994) tuvo un <b>44% de clics</b>",
     "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026",
-    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA"
+    "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
+    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA",
+    "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
+    "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
+    "El primer banner de internet (1994) tuvo un <b>44% de clics</b>",
+    "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007"
   ],
   "cifras": [
     {
@@ -19,9 +19,9 @@
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
     {
-      "num": "$240B",
-      "title": "Meta apunta a 240.000 millones de dólares en 2026",
-      "text": "Según las proyecciones de WARC Media, los ingresos publicitarios de Meta podrían alcanzar los 240.000 millones de dólares este año, un salto del 22,3% frente a 2025.",
+      "num": "60/40",
+      "title": "Facebook factura más, Instagram enamora más",
+      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
@@ -33,11 +33,11 @@
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
     {
-      "num": "60/40",
-      "title": "Facebook factura más, Instagram enamora más",
-      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
-      "fuente": "WARC Media / adobo Magazine",
-      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
+      "num": "+33%",
+      "title": "Gana más mostrando el mismo anuncio",
+      "text": "En el primer trimestre de 2026 las impresiones publicitarias subieron 19% y, al mismo tiempo, el precio promedio por anuncio otro 12%: más volumen y más valor, a la vez.",
+      "fuente": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/415064/meta-expected-to-boost-advertising-by-22-in-2026.html"
     }
   ],
   "historia": [
@@ -49,11 +49,11 @@
       "url": "https://en.wikipedia.org/wiki/Facebook_Beacon"
     },
     {
-      "num": "2004",
-      "title": "El primer anuncio de Facebook costaba 10 dólares al día",
-      "text": "Corría 2004 y la red aún vivía dentro de Harvard. Los primeros anuncios se llamaban 'Flyers': banners simples para negocios locales.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
+      "num": "44% CTR",
+      "title": "El primer banner de la historia tuvo un CTR del 44%",
+      "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
+      "fuente": "Digiday",
+      "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
     },
     {
       "num": "2004 → hoy",
@@ -63,11 +63,11 @@
       "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     },
     {
-      "num": "44% CTR",
-      "title": "El primer banner de la historia tuvo un CTR del 44%",
-      "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
-      "fuente": "Digiday",
-      "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
+      "num": "$5 ≈ 1.000",
+      "title": "Con 5 dólares llegabas a mil personas",
+      "text": "Cuando Facebook Ads se abrió al público en 2007, un presupuesto mínimo de apenas 5 dólares ya alcanzaba a cerca de 1.000 personas.",
+      "fuente": "Historia de Facebook — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     }
   ],
   "algoritmo": [
@@ -79,11 +79,11 @@
       "url": "https://www.theinterconnections.com/blog/meta-ads-2026"
     },
     {
-      "num": "25/semana",
-      "title": "El umbral de conversiones bajó en 2026",
-      "text": "Las actualizaciones de Advantage+ en 2026 redujeron el mínimo de eventos de conversión semanales necesarios de 50 a 25, haciendo que las campañas con IA sean accesibles para cuentas más pequeñas.",
-      "fuente": "Benly",
-      "url": "https://benly.ai/learn/meta-ads/advantage-plus-updates-2026"
+      "num": "Advantage+",
+      "title": "La automatización dejó de ser opcional",
+      "text": "Cada vez más anunciantes delegan la segmentación, el presupuesto y hasta la creatividad de sus campañas a los sistemas automatizados de Meta, en vez de configurarlos manualmente.",
+      "fuente": "AdAmigo",
+      "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
       "num": "IA generativa",
@@ -93,11 +93,11 @@
   ],
   "curiosidades": [
     {
-      "num": "$125–145B",
-      "title": "Invierte en IA más que el PIB de países enteros",
-      "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
-      "fuente": "MediaNews4u",
-      "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
+      "num": "4.52x vs 3.70x",
+      "title": "Las campañas automáticas rinden ~22% más",
+      "text": "Las campañas Advantage+ Shopping promedian un ROAS de 4.52x frente a 3.70x de las campañas manuales equivalentes, según benchmarks de la industria en 2026.",
+      "fuente": "AdAmigo",
+      "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
       "num": "∞ variantes",
@@ -121,10 +121,10 @@
       "art": "c"
     },
     {
-      "top": "Yo subiendo el presupuesto $10 al día",
-      "emoji": "📈",
-      "badge": "CPM +37%",
-      "bottom": "El CPM: \"gracias por el aumento\"",
+      "top": "Meta lanza una actualización sin avisar",
+      "emoji": "🌀",
+      "badge": "LUNES 8:00 AM",
+      "bottom": "Todo el equipo de Ads, a la vez",
       "art": "a"
     },
     {
@@ -135,11 +135,11 @@
       "art": "c"
     },
     {
-      "top": "Meta lanza una actualización sin avisar",
-      "emoji": "🌀",
-      "badge": "LUNES 8:00 AM",
-      "bottom": "Todo el equipo de Ads, a la vez",
-      "art": "a"
+      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
+      "emoji": "🧠",
+      "badge": "FASE DE APRENDIZAJE",
+      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "art": "b"
     },
     {
       "top": "Advantage+ optimizando la campaña",
@@ -149,23 +149,23 @@
       "art": "b"
     },
     {
-      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
-      "emoji": "🧠",
-      "badge": "FASE DE APRENDIZAJE",
-      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
-      "art": "b"
+      "top": "Yo subiendo el presupuesto $10 al día",
+      "emoji": "📈",
+      "badge": "CPM +37%",
+      "bottom": "El CPM: \"gracias por el aumento\"",
+      "art": "a"
     }
   ],
   "noticias": [
     {
+      "titulo": "Apple: 19 apps falsas de Meta Ads Manager pasan su revisión - El Ecosistema Startup",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazNJSWZPYjUtUGRtd2RiVk01OWd0Y2MtcmFpTDBIal9NN0ZObHJRS2RVdEtNQXFSMkFlZVpDdUQyTDdFZUtvaVdFaVRwVWpqTkFpNnFNNEtfVkpQeWsxN2t6RkpzMHFBWUF0RjVJSkhOa2tmOUxZZGVhUU5iZ0lHV2lpbXZ1MkNIaFpiRkI3ZkpvUDg?oc=5",
+      "fuente": "El Ecosistema Startup"
+    },
+    {
       "titulo": "Edu Huarte, experto en Meta Ads: “El marketing digital es el motor de la empresa y debe gestionarse desde dentro” - La Vanguardia",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT1ZPZTZsd1U1V29RcDgtMWV4aEY5TVp1RXgzNWQ5TUM4dHd6UVVPQlhNLXB4ZEpZSHdHLS1KeDZLSFRqZi11Z1N5VEMzOXljTXRQb2dCLXZqWVR4cEdjTWxuMXJtWEpfNElkTnBJajZiVE5Od2VqREtYczc0WC1SRllWYV9CVGVxbEJRdml4aHRhY0FGaHRXZmdzV0RxaTc0dkNZYUtua2JzRXB0MFhmcVpJTU5uS2JuQkFQVXQxb2V5UGI4MlBfVFlvR3haWWI5M2hmMTFoRzg0RnVEdlZNTjBtdHJUcWtnNy1jSHo4SlBvVE5Yb2J3WjgxZXNuZTTSAYQCQVVfeXFMTUpPRnZpZkVOSUZOc2p5WTZ5NkdGd2x4Tm9YSnVJR3Rtekdad3hDdXVqUnlOeU5JWExJR3FDWlpMYUNCZWZrX3I3SFFSWE5wRDhNMnZyOHNUNW00TURhSzliQUlLRW1XcnR3dGoyT1Y1NlN5cGVUdnpzWG9TVnd2cVRIWm1qRmNFZGpSYjQtSUxwYUxhT1BPUzBEXzNpeFlQcXJVT0pZa1BzdjZSWm5TaXlZdEJpLTJ6Sy1lMEI3cTl3bWFzckwzQ0pZb2wxZFBYTU1CNGpPSUdGcUo4blM1QTFHRDdIMHdRbHNuRFVqTWpZaTh3czhHRllEMGcxVG5tdUlfSVM?oc=5",
       "fuente": "La Vanguardia"
-    },
-    {
-      "titulo": "Cómo hacer una campaña de publicidad en Tinder - TreceBits",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FNGZRUzI5V1ZTUWUwenUzZkw4dnozMk0td3Z4U0s2cUlGRlI2QnVIbG1NTmtpbzV3Y0w5bDZyakwzMm8xZXJYcHFsanRQbVF3b1lwQjZJeGM5ckVsNGRHbXNZWTAwa01mdXBSSkQyZWg?oc=5",
-      "fuente": "TreceBits"
     },
     {
       "titulo": "Las 5 mejores agencias españolas de Meta Ads para 2027 - Cyberclick",
@@ -173,14 +173,14 @@
       "fuente": "Cyberclick"
     },
     {
-      "titulo": "Meta Uses Instagram to Boost Advertising Through Muse AI Agent - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSW1DVHZzbVNGbWlpVXlYMURva1p5LWs2R2ZuWHZfMzFZaGhrQlVBTHNLWlN3QTNYekFlLU11U2lBTnRkWVNzSm91WkFXVVgxMUF3SHNtRWdMX0NOeVZMVXVvbnF6UzdTWVNuWDdQRG1mUFJUcENNNHFXbGpUZGx2N1dMWWFBMWlIMmhPU2N3SUFzM0lrUk9Oa0N0WjNqZ3V3RTQ1OTZoMmJYalEyQ2d4Tjh2bTZZVVkydXJreklsNC1Ndw?oc=5",
-      "fuente": "TradingView"
+      "titulo": "Cómo hacer una campaña de publicidad en Tinder - TreceBits",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FNGZRUzI5V1ZTUWUwenUzZkw4dnozMk0td3Z4U0s2cUlGRlI2QnVIbG1NTmtpbzV3Y0w5bDZyakwzMm8xZXJYcHFsanRQbVF3b1lwQjZJeGM5ckVsNGRHbXNZWTAwa01mdXBSSkQyZWg?oc=5",
+      "fuente": "TreceBits"
     },
     {
-      "titulo": "Una campaña global de malvertising amenaza cuentas empresariales de Meta - The Officer",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekEwR0RXNUlJckJ5c2FSRzRNQUtSeHZsVkFCem94cVdNWTdDUVg2dUlVNXJBSkVrZ0JlSkFwN2I5c2kwU2FoUW9lNE81X0E4bkYwY2txTGttQS1xc1ROWGFWeWFld3pScVNBZjctbWhETjM3QnJSdnJtN0dsY0tRb0xZUUlrT1c3a2Jicms5Ti1CSUk4VV9iX2cwYw?oc=5",
-      "fuente": "The Officer"
+      "titulo": "Métricas de Meta Ads: Qué Medir y Cómo Interpretarlas - Metricool",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Y1BQQWY1TThsQjM0MHoyRHdHejg1ZjBRN2NKV0MzMnJud1dzVm5jQ2Q4QkhzSUZkUTlWMWFUdlVwVndlbkdpQ21zcENQdEFxSlViZmd4MVRuRmM?oc=5",
+      "fuente": "Metricool"
     }
   ]
 }
