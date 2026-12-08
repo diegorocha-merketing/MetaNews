@@ -1,29 +1,22 @@
 {
-  "actualizado": "2026-12-06 18:58 UTC",
+  "actualizado": "2026-12-08 00:12 UTC",
   "ticker": [
-    "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
-    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026",
-    "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
-    "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
+    "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
     "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
     "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
-    "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
-    "En 2012 nacieron los Públicos Personalizados en Facebook Ads"
+    "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
+    "En 2012 nacieron los Públicos Personalizados en Facebook Ads",
+    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA",
+    "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
+    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026"
   ],
   "cifras": [
     {
-      "num": "+33%",
-      "title": "Gana más mostrando el mismo anuncio",
-      "text": "En el primer trimestre de 2026 las impresiones publicitarias subieron 19% y, al mismo tiempo, el precio promedio por anuncio otro 12%: más volumen y más valor, a la vez.",
-      "fuente": "MediaPost",
-      "url": "https://www.mediapost.com/publications/article/415064/meta-expected-to-boost-advertising-by-22-in-2026.html"
-    },
-    {
-      "num": "IA + Ads",
-      "title": "El negocio de anuncios financia la carrera de IA",
-      "text": "WARC Media describe un 'volante' donde los ingresos publicitarios financian la inversión en IA de Meta, que a su vez mejora el rendimiento de los anuncios y atrae más inversión publicitaria.",
-      "fuente": "WARC Media / adobo Magazine",
-      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
+      "num": "3.5B+",
+      "title": "Más de 3.500 millones de personas al día",
+      "text": "Meta reporta más de 3.500 millones de usuarios diarios combinados entre sus aplicaciones: Facebook, Instagram, WhatsApp y Messenger.",
+      "fuente": "MarketingReport",
+      "url": "https://marketingreport.one/news/meta-to-earn-240bn-from-advertising-in-2026.html"
     },
     {
       "num": "11.8M",
@@ -33,27 +26,27 @@
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
     {
-      "num": "$240B",
-      "title": "Meta apunta a 240.000 millones de dólares en 2026",
-      "text": "Según las proyecciones de WARC Media, los ingresos publicitarios de Meta podrían alcanzar los 240.000 millones de dólares este año, un salto del 22,3% frente a 2025.",
+      "num": "60/40",
+      "title": "Facebook factura más, Instagram enamora más",
+      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
+      "fuente": "WARC Media / adobo Magazine",
+      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
+    },
+    {
+      "num": "IA + Ads",
+      "title": "El negocio de anuncios financia la carrera de IA",
+      "text": "WARC Media describe un 'volante' donde los ingresos publicitarios financian la inversión en IA de Meta, que a su vez mejora el rendimiento de los anuncios y atrae más inversión publicitaria.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     }
   ],
   "historia": [
     {
-      "num": "$5 ≈ 1.000",
-      "title": "Con 5 dólares llegabas a mil personas",
-      "text": "Cuando Facebook Ads se abrió al público en 2007, un presupuesto mínimo de apenas 5 dólares ya alcanzaba a cerca de 1.000 personas.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
-    },
-    {
-      "num": "2004 → hoy",
-      "title": "De banners universitarios a un imperio publicitario",
-      "text": "Lo que empezó como anuncios locales para estudiantes de Harvard se convirtió, dos décadas después, en uno de los negocios publicitarios más grandes del mundo.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
+      "num": "2012",
+      "title": "Nacen los Públicos Personalizados",
+      "text": "En 2012 Facebook lanzó Custom Audiences, la función que permitió a las marcas subir sus propias bases de datos de clientes para encontrarlos en la plataforma.",
+      "fuente": "Jon Loomer Digital",
+      "url": "https://www.jonloomer.com/facebook-ads-custom-audiences-guide/"
     },
     {
       "num": "2007–2009",
@@ -63,20 +56,27 @@
       "url": "https://en.wikipedia.org/wiki/Facebook_Beacon"
     },
     {
-      "num": "2004",
-      "title": "El primer anuncio de Facebook costaba 10 dólares al día",
-      "text": "Corría 2004 y la red aún vivía dentro de Harvard. Los primeros anuncios se llamaban 'Flyers': banners simples para negocios locales.",
+      "num": "44% CTR",
+      "title": "El primer banner de la historia tuvo un CTR del 44%",
+      "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
+      "fuente": "Digiday",
+      "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
+    },
+    {
+      "num": "2004 → hoy",
+      "title": "De banners universitarios a un imperio publicitario",
+      "text": "Lo que empezó como anuncios locales para estudiantes de Harvard se convirtió, dos décadas después, en uno de los negocios publicitarios más grandes del mundo.",
       "fuente": "Historia de Facebook — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     }
   ],
   "algoritmo": [
     {
-      "num": "10.000x",
-      "title": "El motor detrás del feed se llama Andromeda",
-      "text": "Desde finales de 2024, Meta despliega 'Andromeda', un motor de recuperación de anuncios con 10.000 veces más capacidad de modelo que su predecesor. Para 2026 corre en la totalidad de las cuentas de Facebook e Instagram.",
-      "fuente": "Common Thread Collective",
-      "url": "https://commonthreadco.com/blogs/coachs-corner/meta-andromeda-roas-creative-strategy-2026"
+      "num": "Advantage+",
+      "title": "La automatización dejó de ser opcional",
+      "text": "Cada vez más anunciantes delegan la segmentación, el presupuesto y hasta la creatividad de sus campañas a los sistemas automatizados de Meta, en vez de configurarlos manualmente.",
+      "fuente": "AdAmigo",
+      "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
       "num": "IA generativa",
@@ -100,34 +100,25 @@
       "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
-      "num": "$125–145B",
-      "title": "Invierte en IA más que el PIB de países enteros",
-      "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
-      "fuente": "MediaNews4u",
-      "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
-    },
-    {
       "num": "1994",
       "title": "Todo empezó con un banner de 30.000 dólares",
       "text": "El primer banner publicitario de internet se publicó el 27 de octubre de 1994 en HotWired.com — tres años antes de que naciera el concepto moderno de red social.",
       "fuente": "Digiday",
       "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
+    },
+    {
+      "num": "∞ variantes",
+      "title": "Un anuncio nunca se ve igual dos veces",
+      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
     }
   ],
   "memes": [
     {
-      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
-      "emoji": "🧠",
-      "badge": "FASE DE APRENDIZAJE",
-      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "top": "Advantage+ optimizando la campaña",
+      "emoji": "🤖",
+      "badge": "AUTO-PILOTO",
+      "bottom": "Yo, sin tocar nada, mirando el ROAS subir",
       "art": "b"
-    },
-    {
-      "top": "Día 1 del mes: el CPM despierta",
-      "emoji": "☕",
-      "badge": "PRESUPUESTO",
-      "bottom": "Y decide subir \"porque sí\"",
-      "art": "c"
     },
     {
       "top": "Encuentras el anuncio ganador",
@@ -137,24 +128,31 @@
       "art": "c"
     },
     {
-      "top": "Yo subiendo el presupuesto $10 al día",
-      "emoji": "📈",
-      "badge": "CPM +37%",
-      "bottom": "El CPM: \"gracias por el aumento\"",
-      "art": "a"
-    },
-    {
-      "top": "Advantage+ optimizando la campaña",
-      "emoji": "🤖",
-      "badge": "AUTO-PILOTO",
-      "bottom": "Yo, sin tocar nada, mirando el ROAS subir",
-      "art": "b"
-    },
-    {
       "top": "Meta lanza una actualización sin avisar",
       "emoji": "🌀",
       "badge": "LUNES 8:00 AM",
       "bottom": "Todo el equipo de Ads, a la vez",
+      "art": "a"
+    },
+    {
+      "top": "Día 1 del mes: el CPM despierta",
+      "emoji": "☕",
+      "badge": "PRESUPUESTO",
+      "bottom": "Y decide subir \"porque sí\"",
+      "art": "c"
+    },
+    {
+      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
+      "emoji": "🧠",
+      "badge": "FASE DE APRENDIZAJE",
+      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "art": "b"
+    },
+    {
+      "top": "Yo subiendo el presupuesto $10 al día",
+      "emoji": "📈",
+      "badge": "CPM +37%",
+      "bottom": "El CPM: \"gracias por el aumento\"",
       "art": "a"
     }
   ],
@@ -170,11 +168,6 @@
       "fuente": "Infobae"
     },
     {
-      "titulo": "Apple retira 19 apps falsas de Meta Ads Manager de Apple - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFVCdGRES3EzcXE0alJHOEJCbC05RWs0R1YxWjBOUUdwMjA4S3FKVnlKQWtnT1djMXBwUTk4S01yOWJHRjZuekpGN0xoQnVRdThyM0Z5d0pZYlFTN0tVbnJoRmtzV3hoLUZXcEU5TDZkTWhVTlc4QjhQMzNfZVE5d3AyczZvRFM4dGRyRWh1QllZQWRNa1ZqRV9CQXh5cWc1STZSZnk4alVnZnlRRkJLc2NnOThFdlVXNV9JUllR?oc=5",
-      "fuente": "KarloBag.eu"
-    },
-    {
       "titulo": "La App Store de Apple elimina 19 apps falsas que se hacían pasar por Meta Ads - mecambioaMac",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlBDQTBIdHljR0wwLW1UWTR3Y0R6akxUUXlZUFp5QUIyVHFQdzctazVkVU9hai12WTdXeVFWRExKNnZLeUNmS1JQVVV1YWc0T2JwSjFFYjRpQXRPdFh4azEzY05uT0U1R1JSYWc5VmpTZm9ZYnByWHBhdGpJcXRfd1ZhcUZjbU1hMmR2NV94Wko3VkNBZnpGUkJyZlczZVFfLUFQejR3?oc=5",
       "fuente": "mecambioaMac"
@@ -183,6 +176,11 @@
       "titulo": "Las 5 mejores agencias españolas de Meta Ads para 2027 - Cyberclick",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObTFROVJEcjZCN3hFNjNxWUtTcnBBOFFERHEwT21GX0xpdU45S1JWUVJrNS1yNkpyLXRwYWJZM1lMOE1SNkFfOWJlNW5lRVo2bjF1bDA1NE9BZUhDcDlaM0dUMDhuV2tHSTgxeUJKa1d2bkZXZVpyVDE3RDA4ZVBSd243X2dlS3lyalhQT3hVM1pUbU9PaEtrQdIBqAFBVV95cUxOLTFXVDZ0WWVwSGFIQUxLRmJsVzhIZ2xyZnRQaDRiRDQ0NVc2TlRHVXZBdUZoYVpKS1BCaHFtdnFvN0QzbVd5cVVUeUhlR0xmZkw4eWprRFpMLTltWVd0c3UySjZYZ2RFa3JGcTBUOUVwNHNySnNnaUVhZm1oNGFGXzBCQ3ZSTDlYcnVuTFUyeVdvcGRKcFloSFdNMXA1b3Vwck41TGt3RWg?oc=5",
       "fuente": "Cyberclick"
+    },
+    {
+      "titulo": "Apple retira 19 apps falsas de Meta Ads Manager de Apple - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFVCdGRES3EzcXE0alJHOEJCbC05RWs0R1YxWjBOUUdwMjA4S3FKVnlKQWtnT1djMXBwUTk4S01yOWJHRjZuekpGN0xoQnVRdThyM0Z5d0pZYlFTN0tVbnJoRmtzV3hoLUZXcEU5TDZkTWhVTlc4QjhQMzNfZVE5d3AyczZvRFM4dGRyRWh1QllZQWRNa1ZqRV9CQXh5cWc1STZSZnk4alVnZnlRRkJLc2NnOThFdlVXNV9JUllR?oc=5",
+      "fuente": "KarloBag.eu"
     }
   ]
 }
