@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16 04:54 UTC",
+  "actualizado": "2026-12-16 20:06 UTC",
   "ticker": [
     "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
     "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
@@ -158,9 +158,14 @@
   ],
   "noticias": [
     {
-      "titulo": "Publicidad en línea lleva a Francia a multar a Meta - Inspenet",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMXhXeFB1LWJfUXlJOGlJeUtCVWZXYjNtUkNvTlFHMXR5S203VTRnN3ZSbTE0MzJjc0R1SnVVTmFvd0lvUjdjVVBSM01oeDR3cTFXNXhtTGd5Mk94amxZMnV3Qm1QU3pxOUR0MEVFQm5ycUVUVHQ1SmZzQXJNa2M?oc=5",
+      "titulo": "Caída de Meta con fallos en Instagram, Facebook y WhatsApp - Inspenet",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xc29jcXVrbmpTZ0lTZmZfSVd3bF80WERjdlljUHh6cmVKSUhQelNyUG9kTmJpRlFaVXhsMkVlcDU5UDFzTEg3RzhSQWdBQjJBOFJtdG9yMHppcmM0RWRzand6dDdLWk04OVNXTGNoTTdEOFVzQkxncXFZcU0?oc=5",
       "fuente": "Inspenet"
+    },
+    {
+      "titulo": "Weekly Recap: Meta revenue beats estimates and expects spending of $135 billion to $145 billion - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUJkUnhHT1lZZW15QjZmOVlpTWN6eDZXUG5rRE5fbmp1ZXJqak1zMmlsNW82Z2ZiSU9HOXRXUWpELURkUTV3MlVZT1pKRHB0NXdjU05VMExjUXRMRnlvZkQtWFdfclA5U21IVVFpU0k2WksxaXU5ZmFhVGx2Q0xSTnZDV2U1YlM4T0hMU2JUb3NRZXlxU25DZm9JY1lnWExPdU9BYS1ZZVY0R3Z4cmpCSWxCZXZOQVJEY3ZkREJnM2NpMG0ySENHekM1aVJpdXh5cllWSXZNV0ZGRlJHZGNaemhuSUhxb3BH?oc=5",
+      "fuente": "TradingView"
     },
     {
       "titulo": "Francia multa a Meta con 275 millones por abusar de su posición dominante en publicidad - Expansión",
@@ -173,14 +178,9 @@
       "fuente": "Grupo Goberna"
     },
     {
-      "titulo": "Weekly Recap: Meta revenue beats estimates and expects spending of $135 billion to $145 billion - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUJkUnhHT1lZZW15QjZmOVlpTWN6eDZXUG5rRE5fbmp1ZXJqak1zMmlsNW82Z2ZiSU9HOXRXUWpELURkUTV3MlVZT1pKRHB0NXdjU05VMExjUXRMRnlvZkQtWFdfclA5U21IVVFpU0k2WksxaXU5ZmFhVGx2Q0xSTnZDV2U1YlM4T0hMU2JUb3NRZXlxU25DZm9JY1lnWExPdU9BYS1ZZVY0R3Z4cmpCSWxCZXZOQVJEY3ZkREJnM2NpMG0ySENHekM1aVJpdXh5cllWSXZNV0ZGRlJHZGNaemhuSUhxb3BH?oc=5",
-      "fuente": "TradingView"
-    },
-    {
-      "titulo": "La caída de Meta interrumpe la gestión de anuncios en Facebook e Instagram - Demócrata",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk43YVlnZUpDdWczRUZCUkRPZ3NHemI3VjNVVmdnamJpa0p3YmVTNWNqZkdYMkxSWnFEaHpseXlJbkgyR296OWh1WkpFamd2Q2FDSmNURFh6TDMtUlZPYWhDaF9HczF3MEY3ZkNYbk0ySGNPNEFpOE5CU2JiQ0oyXzc0VFUzTi1ILWxPck5jWEJGUlU5d19OX2VB0gGfAUFVX3lxTE5JY1ZaSHU4N181MHlXQXZEMlhRc3BqV0o3djFuNmt0ZGtFVmZadncxcFVHUXVWVlprWDhwMDZHc3NrRHpWT3hVWUhpOUxzOGtxS296OTloanN0MVFCOTlJcVc4R2NsaXBqalN6bTViaVlEQXNRdWpfUkZuaDBOTU9CVWpueVY2VGUxTlZUaW5mRWtDeGpoMi1BRDlTSFRiYw?oc=5",
-      "fuente": "Demócrata"
+      "titulo": "Meta sufre una caída a nivel mundial y aplicaciones como WhatsApp o Instagram se han visto afectadas - ABC",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUVFal82Y21ZYmdBdGVKdkxsNnFnQWM0QzRTMVBncDlXUXBDNk5tc3k4VnppTEF0NWMycEtnVE9TbllyUGJDT3VOR3JneFY0VDZPb19ZbjUweGhRNmNOZWR1cHkxLXVGOFdpUTN5SmlIem5tRnZUZDExYmpOMFVBbUlBdjlMRXJrQVAxR0VhN3gzVzJuSnI3N0RjQWgzcHZJMTB2U2ZCaVnSAa4BQVVfeXFMUFZVdENJQXFjalBlM1huVFdtTXRlRzVkVURHcVA5cVpuLTh2dmJXUk5hYTc1M3ZYN2RYUEJNSk1fR281ZEdPZlZRblhodGkyUFJldkVyeE1QMU53RDBrV2txT0g4a3NLTFZTUXVjclVZUy1tSHQ3QUVnS0wycWNGYmtDR0NqWlY4cEsyelBPMVF2VUl3c0cxYUFxSGxkQVMwd1IwVzJFaFFpTFRNMTZn?oc=5",
+      "fuente": "ABC"
     }
   ]
 }
