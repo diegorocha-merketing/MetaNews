@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-15 08:07 UTC",
+  "actualizado": "2026-12-16 04:54 UTC",
   "ticker": [
+    "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
     "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
     "El primer banner de internet (1994) tuvo un <b>44% de clics</b>",
     "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
+    "En 2012 nacieron los Públicos Personalizados en Facebook Ads",
+    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026",
     "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
-    "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
-    "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
-    "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
-    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026"
+    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA"
   ],
   "cifras": [
     {
@@ -19,23 +19,23 @@
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
     {
-      "num": "11.8M",
-      "title": "Millones de marcas compiten por tu atención",
-      "text": "Estimaciones de la industria sitúan en varios millones el número de anunciantes activos que hoy pujan dentro del ecosistema publicitario de Meta.",
-      "fuente": "WARC Media / adobo Magazine",
-      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
-    },
-    {
-      "num": "+33%",
-      "title": "Gana más mostrando el mismo anuncio",
-      "text": "En el primer trimestre de 2026 las impresiones publicitarias subieron 19% y, al mismo tiempo, el precio promedio por anuncio otro 12%: más volumen y más valor, a la vez.",
-      "fuente": "MediaPost",
-      "url": "https://www.mediapost.com/publications/article/415064/meta-expected-to-boost-advertising-by-22-in-2026.html"
+      "num": "3.5B+",
+      "title": "Más de 3.500 millones de personas al día",
+      "text": "Meta reporta más de 3.500 millones de usuarios diarios combinados entre sus aplicaciones: Facebook, Instagram, WhatsApp y Messenger.",
+      "fuente": "MarketingReport",
+      "url": "https://marketingreport.one/news/meta-to-earn-240bn-from-advertising-in-2026.html"
     },
     {
       "num": "IA + Ads",
       "title": "El negocio de anuncios financia la carrera de IA",
       "text": "WARC Media describe un 'volante' donde los ingresos publicitarios financian la inversión en IA de Meta, que a su vez mejora el rendimiento de los anuncios y atrae más inversión publicitaria.",
+      "fuente": "WARC Media / adobo Magazine",
+      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
+    },
+    {
+      "num": "60/40",
+      "title": "Facebook factura más, Instagram enamora más",
+      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     }
@@ -49,18 +49,11 @@
       "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     },
     {
-      "num": "2007–2009",
-      "title": "Beacon: el experimento que casi hunde la confianza",
-      "text": "En 2007 Facebook lanzó Beacon, un sistema que publicaba automáticamente las compras de los usuarios como anuncios frente a sus amigos. Cerró en 2009 tras una demanda colectiva por privacidad.",
-      "fuente": "Wikipedia — Facebook Beacon",
-      "url": "https://en.wikipedia.org/wiki/Facebook_Beacon"
-    },
-    {
-      "num": "$5 ≈ 1.000",
-      "title": "Con 5 dólares llegabas a mil personas",
-      "text": "Cuando Facebook Ads se abrió al público en 2007, un presupuesto mínimo de apenas 5 dólares ya alcanzaba a cerca de 1.000 personas.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
+      "num": "2012",
+      "title": "Nacen los Públicos Personalizados",
+      "text": "En 2012 Facebook lanzó Custom Audiences, la función que permitió a las marcas subir sus propias bases de datos de clientes para encontrarlos en la plataforma.",
+      "fuente": "Jon Loomer Digital",
+      "url": "https://www.jonloomer.com/facebook-ads-custom-audiences-guide/"
     },
     {
       "num": "2004 → hoy",
@@ -68,6 +61,13 @@
       "text": "Lo que empezó como anuncios locales para estudiantes de Harvard se convirtió, dos décadas después, en uno de los negocios publicitarios más grandes del mundo.",
       "fuente": "Historia de Facebook — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
+    },
+    {
+      "num": "44% CTR",
+      "title": "El primer banner de la historia tuvo un CTR del 44%",
+      "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
+      "fuente": "Digiday",
+      "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
     }
   ],
   "algoritmo": [
@@ -79,27 +79,23 @@
       "url": "https://benly.ai/learn/meta-ads/advantage-plus-updates-2026"
     },
     {
-      "num": "3–8seg",
-      "title": "El gancho se decide en los primeros segundos",
-      "text": "Bajo el sistema actual, el 'hook rate' —el porcentaje de personas que sigue viendo un video pasados los primeros segundos— es el indicador que más predice si un anuncio en video va a funcionar.",
-      "fuente": "The Interconnections",
-      "url": "https://www.theinterconnections.com/blog/meta-ads-2026"
+      "num": "IA generativa",
+      "title": "El algoritmo también genera los anuncios",
+      "text": "Las herramientas de generación de imagen y texto integradas en Meta Ads permiten crear variaciones de un mismo anuncio automáticamente, algo impensado hace pocos años."
     },
     {
-      "num": "10.000x",
-      "title": "El motor detrás del feed se llama Andromeda",
-      "text": "Desde finales de 2024, Meta despliega 'Andromeda', un motor de recuperación de anuncios con 10.000 veces más capacidad de modelo que su predecesor. Para 2026 corre en la totalidad de las cuentas de Facebook e Instagram.",
-      "fuente": "Common Thread Collective",
-      "url": "https://commonthreadco.com/blogs/coachs-corner/meta-andromeda-roas-creative-strategy-2026"
+      "num": "Advantage+",
+      "title": "La automatización dejó de ser opcional",
+      "text": "Cada vez más anunciantes delegan la segmentación, el presupuesto y hasta la creatividad de sus campañas a los sistemas automatizados de Meta, en vez de configurarlos manualmente.",
+      "fuente": "AdAmigo",
+      "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     }
   ],
   "curiosidades": [
     {
-      "num": "$125–145B",
-      "title": "Invierte en IA más que el PIB de países enteros",
-      "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
-      "fuente": "MediaNews4u",
-      "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
+      "num": "∞ variantes",
+      "title": "Un anuncio nunca se ve igual dos veces",
+      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
     },
     {
       "num": "4.52x vs 3.70x",
@@ -109,11 +105,11 @@
       "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
-      "num": "1994",
-      "title": "Todo empezó con un banner de 30.000 dólares",
-      "text": "El primer banner publicitario de internet se publicó el 27 de octubre de 1994 en HotWired.com — tres años antes de que naciera el concepto moderno de red social.",
-      "fuente": "Digiday",
-      "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
+      "num": "$125–145B",
+      "title": "Invierte en IA más que el PIB de países enteros",
+      "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
+      "fuente": "MediaNews4u",
+      "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
     }
   ],
   "memes": [
@@ -125,17 +121,10 @@
       "art": "a"
     },
     {
-      "top": "Encuentras el anuncio ganador",
-      "emoji": "🔁",
-      "badge": "DUPLICAR",
-      "bottom": "Lo duplicas 6 veces antes de dormir",
-      "art": "c"
-    },
-    {
-      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
-      "emoji": "🧠",
-      "badge": "FASE DE APRENDIZAJE",
-      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "top": "Advantage+ optimizando la campaña",
+      "emoji": "🤖",
+      "badge": "AUTO-PILOTO",
+      "bottom": "Yo, sin tocar nada, mirando el ROAS subir",
       "art": "b"
     },
     {
@@ -146,30 +135,37 @@
       "art": "c"
     },
     {
-      "top": "Advantage+ optimizando la campaña",
-      "emoji": "🤖",
-      "badge": "AUTO-PILOTO",
-      "bottom": "Yo, sin tocar nada, mirando el ROAS subir",
-      "art": "b"
-    },
-    {
       "top": "Meta lanza una actualización sin avisar",
       "emoji": "🌀",
       "badge": "LUNES 8:00 AM",
       "bottom": "Todo el equipo de Ads, a la vez",
       "art": "a"
+    },
+    {
+      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
+      "emoji": "🧠",
+      "badge": "FASE DE APRENDIZAJE",
+      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "art": "b"
+    },
+    {
+      "top": "Encuentras el anuncio ganador",
+      "emoji": "🔁",
+      "badge": "DUPLICAR",
+      "bottom": "Lo duplicas 6 veces antes de dormir",
+      "art": "c"
     }
   ],
   "noticias": [
     {
-      "titulo": "Caída de Meta con fallos en Instagram, Facebook y WhatsApp - Inspenet",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xc29jcXVrbmpTZ0lTZmZfSVd3bF80WERjdlljUHh6cmVKSUhQelNyUG9kTmJpRlFaVXhsMkVlcDU5UDFzTEg3RzhSQWdBQjJBOFJtdG9yMHppcmM0RWRzand6dDdLWk04OVNXTGNoTTdEOFVzQkxncXFZcU0?oc=5",
+      "titulo": "Publicidad en línea lleva a Francia a multar a Meta - Inspenet",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMXhXeFB1LWJfUXlJOGlJeUtCVWZXYjNtUkNvTlFHMXR5S203VTRnN3ZSbTE0MzJjc0R1SnVVTmFvd0lvUjdjVVBSM01oeDR3cTFXNXhtTGd5Mk94amxZMnV3Qm1QU3pxOUR0MEVFQm5ycUVUVHQ1SmZzQXJNa2M?oc=5",
       "fuente": "Inspenet"
     },
     {
-      "titulo": "Weekly Recap: Meta revenue beats estimates and expects spending of $135 billion to $145 billion - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUJkUnhHT1lZZW15QjZmOVlpTWN6eDZXUG5rRE5fbmp1ZXJqak1zMmlsNW82Z2ZiSU9HOXRXUWpELURkUTV3MlVZT1pKRHB0NXdjU05VMExjUXRMRnlvZkQtWFdfclA5U21IVVFpU0k2WksxaXU5ZmFhVGx2Q0xSTnZDV2U1YlM4T0hMU2JUb3NRZXlxU25DZm9JY1lnWExPdU9BYS1ZZVY0R3Z4cmpCSWxCZXZOQVJEY3ZkREJnM2NpMG0ySENHekM1aVJpdXh5cllWSXZNV0ZGRlJHZGNaemhuSUhxb3BH?oc=5",
-      "fuente": "TradingView"
+      "titulo": "Francia multa a Meta con 275 millones por abusar de su posición dominante en publicidad - Expansión",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWElEdmRZS1V6VWUtUGFKanlDZ21adWZFbG8xTld5c1NKc0pMSHhjUUdnYzdPVEpYU1NEaWFjbUQtMXA3bHBOQ0VHVTRzMzhIVENablNRZUctY1FOU05yNG9UdGlKY0xKNHZmTzBDSWlTV3MyUTBiLXJJOEVfeUtGa3lKdkRxQlZiLVVtemdQYnltdC15cHdYeFplTV9qRGtFXy1vR2FSMVA4Tmp0SldJNkhUbmtHMWE3cl9QU2VB0gG-AUFVX3lxTFAwVl82RmxlOVNlU0tRZFNQUDY0S2lmeGJHSzM5QVYxTlFVNkRwSHV0YjZpQmwxZ2dkVlhpVlZuajNwX2s0X21RekdRb2RPUVdXcEZQTWpPS09VbUZoSWlfRWh6eWt2NXJJcWNUVjVPU1AwVWxJMzFTNWEybllnWDRWSWxTSGNuUkQyUUNuS05WTFNOQkRhTU93RGxRU0RCM09sOWNSMXdFYjV0UXpjdkx4ZER1d2FKSzByZFBDZ1E?oc=5",
+      "fuente": "Expansión"
     },
     {
       "titulo": "Anuncios electorales en Meta Ads: cómo configurar «Pagado por» y cuándo declarar la IA - Grupo Goberna",
@@ -177,14 +173,14 @@
       "fuente": "Grupo Goberna"
     },
     {
-      "titulo": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta? - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0FwazR0Y19PZlZuSXRKWi1EWkQ2VFBqVk5ndlp2Rk5LbHplOUpNbndRc216Yy02YmYyUmhMNFpPemU0V09Hb3dFNW9BaVRZLWJ1eG9YUUFtUl9Hb05mSWtCRFFRY1pJRVJIQkViTnhFbXloYTRHWGgwdDVnekZWNi1GZmZXeFFYQXNIMEhOSlVHMnJDSTZVd0pZSzEzQjZjVkx0cHVtN0NDeWhiRnZGUTlieDhMQlJxQnljWmFRNGNCRFFYR09xNUtzbw?oc=5",
-      "fuente": "TIKR.com"
+      "titulo": "Weekly Recap: Meta revenue beats estimates and expects spending of $135 billion to $145 billion - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOUJkUnhHT1lZZW15QjZmOVlpTWN6eDZXUG5rRE5fbmp1ZXJqak1zMmlsNW82Z2ZiSU9HOXRXUWpELURkUTV3MlVZT1pKRHB0NXdjU05VMExjUXRMRnlvZkQtWFdfclA5U21IVVFpU0k2WksxaXU5ZmFhVGx2Q0xSTnZDV2U1YlM4T0hMU2JUb3NRZXlxU25DZm9JY1lnWExPdU9BYS1ZZVY0R3Z4cmpCSWxCZXZOQVJEY3ZkREJnM2NpMG0ySENHekM1aVJpdXh5cllWSXZNV0ZGRlJHZGNaemhuSUhxb3BH?oc=5",
+      "fuente": "TradingView"
     },
     {
-      "titulo": "Meta restablece servicios de WhatsApp Business y Facebook Ads tras interrupciones - :: TERMOMETRO EN LINEA ::",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84bFdadzhzTUtoNWhLWllHUzUxSnhMRkQ3QVBfQWw0WXV3NDZUQkFKMGU4SGxDQzN5RGJFV0UzenplQXRLM3BrMFV1V2p6WEdGR2pMakVJU1h0YnpSRWtOdzl3RGh3UzBaQXZTcnMtNXpfbVIzWkdaTFNtRVQ?oc=5",
-      "fuente": ":: TERMOMETRO EN LINEA ::"
+      "titulo": "La caída de Meta interrumpe la gestión de anuncios en Facebook e Instagram - Demócrata",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk43YVlnZUpDdWczRUZCUkRPZ3NHemI3VjNVVmdnamJpa0p3YmVTNWNqZkdYMkxSWnFEaHpseXlJbkgyR296OWh1WkpFamd2Q2FDSmNURFh6TDMtUlZPYWhDaF9HczF3MEY3ZkNYbk0ySGNPNEFpOE5CU2JiQ0oyXzc0VFUzTi1ILWxPck5jWEJGUlU5d19OX2VB0gGfAUFVX3lxTE5JY1ZaSHU4N181MHlXQXZEMlhRc3BqV0o3djFuNmt0ZGtFVmZadncxcFVHUXVWVlprWDhwMDZHc3NrRHpWT3hVWUhpOUxzOGtxS296OTloanN0MVFCOTlJcVc4R2NsaXBqalN6bTViaVlEQXNRdWpfUkZuaDBOTU9CVWpueVY2VGUxTlZUaW5mRWtDeGpoMi1BRDlTSFRiYw?oc=5",
+      "fuente": "Demócrata"
     }
   ]
 }
