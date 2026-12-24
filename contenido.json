@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-23 17:40 UTC",
+  "actualizado": "2026-12-24 17:29 UTC",
   "ticker": [
-    "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
-    "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
     "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
-    "En 2012 nacieron los Públicos Personalizados en Facebook Ads",
-    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026",
-    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA",
     "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
-    "El primer banner de internet (1994) tuvo un <b>44% de clics</b>"
+    "En 2012 nacieron los Públicos Personalizados en Facebook Ads",
+    "Meta proyecta <b>$240.000M</b> en ingresos publicitarios para 2026",
+    "El primer banner de internet (1994) tuvo un <b>44% de clics</b>",
+    "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
+    "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
+    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA"
   ],
   "cifras": [
     {
-      "num": "IA + Ads",
-      "title": "El negocio de anuncios financia la carrera de IA",
-      "text": "WARC Media describe un 'volante' donde los ingresos publicitarios financian la inversión en IA de Meta, que a su vez mejora el rendimiento de los anuncios y atrae más inversión publicitaria.",
+      "num": "$240B",
+      "title": "Meta apunta a 240.000 millones de dólares en 2026",
+      "text": "Según las proyecciones de WARC Media, los ingresos publicitarios de Meta podrían alcanzar los 240.000 millones de dólares este año, un salto del 22,3% frente a 2025.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
@@ -26,25 +26,25 @@
       "url": "https://marketingreport.one/news/meta-to-earn-240bn-from-advertising-in-2026.html"
     },
     {
-      "num": "60/40",
-      "title": "Facebook factura más, Instagram enamora más",
-      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
+      "num": "11.8M",
+      "title": "Millones de marcas compiten por tu atención",
+      "text": "Estimaciones de la industria sitúan en varios millones el número de anunciantes activos que hoy pujan dentro del ecosistema publicitario de Meta.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     },
     {
-      "num": "$240B",
-      "title": "Meta apunta a 240.000 millones de dólares en 2026",
-      "text": "Según las proyecciones de WARC Media, los ingresos publicitarios de Meta podrían alcanzar los 240.000 millones de dólares este año, un salto del 22,3% frente a 2025.",
+      "num": "60/40",
+      "title": "Facebook factura más, Instagram enamora más",
+      "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     }
   ],
   "historia": [
     {
-      "num": "2004 → hoy",
-      "title": "De banners universitarios a un imperio publicitario",
-      "text": "Lo que empezó como anuncios locales para estudiantes de Harvard se convirtió, dos décadas después, en uno de los negocios publicitarios más grandes del mundo.",
+      "num": "2004",
+      "title": "El primer anuncio de Facebook costaba 10 dólares al día",
+      "text": "Corría 2004 y la red aún vivía dentro de Harvard. Los primeros anuncios se llamaban 'Flyers': banners simples para negocios locales.",
       "fuente": "Historia de Facebook — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     },
@@ -56,32 +56,34 @@
       "url": "https://www.jonloomer.com/facebook-ads-custom-audiences-guide/"
     },
     {
+      "num": "2007–2009",
+      "title": "Beacon: el experimento que casi hunde la confianza",
+      "text": "En 2007 Facebook lanzó Beacon, un sistema que publicaba automáticamente las compras de los usuarios como anuncios frente a sus amigos. Cerró en 2009 tras una demanda colectiva por privacidad.",
+      "fuente": "Wikipedia — Facebook Beacon",
+      "url": "https://en.wikipedia.org/wiki/Facebook_Beacon"
+    },
+    {
       "num": "44% CTR",
       "title": "El primer banner de la historia tuvo un CTR del 44%",
       "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
       "fuente": "Digiday",
       "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
-    },
-    {
-      "num": "2004",
-      "title": "El primer anuncio de Facebook costaba 10 dólares al día",
-      "text": "Corría 2004 y la red aún vivía dentro de Harvard. Los primeros anuncios se llamaban 'Flyers': banners simples para negocios locales.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     }
   ],
   "algoritmo": [
-    {
-      "num": "IA generativa",
-      "title": "El algoritmo también genera los anuncios",
-      "text": "Las herramientas de generación de imagen y texto integradas en Meta Ads permiten crear variaciones de un mismo anuncio automáticamente, algo impensado hace pocos años."
-    },
     {
       "num": "25/semana",
       "title": "El umbral de conversiones bajó en 2026",
       "text": "Las actualizaciones de Advantage+ en 2026 redujeron el mínimo de eventos de conversión semanales necesarios de 50 a 25, haciendo que las campañas con IA sean accesibles para cuentas más pequeñas.",
       "fuente": "Benly",
       "url": "https://benly.ai/learn/meta-ads/advantage-plus-updates-2026"
+    },
+    {
+      "num": "3–8seg",
+      "title": "El gancho se decide en los primeros segundos",
+      "text": "Bajo el sistema actual, el 'hook rate' —el porcentaje de personas que sigue viendo un video pasados los primeros segundos— es el indicador que más predice si un anuncio en video va a funcionar.",
+      "fuente": "The Interconnections",
+      "url": "https://www.theinterconnections.com/blog/meta-ads-2026"
     },
     {
       "num": "Advantage+",
@@ -100,25 +102,25 @@
       "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
     },
     {
+      "num": "∞ variantes",
+      "title": "Un anuncio nunca se ve igual dos veces",
+      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
+    },
+    {
       "num": "$125–145B",
       "title": "Invierte en IA más que el PIB de países enteros",
       "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
       "fuente": "MediaNews4u",
       "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
-    },
-    {
-      "num": "∞ variantes",
-      "title": "Un anuncio nunca se ve igual dos veces",
-      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
     }
   ],
   "memes": [
     {
-      "top": "Día 1 del mes: el CPM despierta",
-      "emoji": "☕",
-      "badge": "PRESUPUESTO",
-      "bottom": "Y decide subir \"porque sí\"",
-      "art": "c"
+      "top": "Yo subiendo el presupuesto $10 al día",
+      "emoji": "📈",
+      "badge": "CPM +37%",
+      "bottom": "El CPM: \"gracias por el aumento\"",
+      "art": "a"
     },
     {
       "top": "Advantage+ optimizando la campaña",
@@ -128,6 +130,13 @@
       "art": "b"
     },
     {
+      "top": "Encuentras el anuncio ganador",
+      "emoji": "🔁",
+      "badge": "DUPLICAR",
+      "bottom": "Lo duplicas 6 veces antes de dormir",
+      "art": "c"
+    },
+    {
       "top": "Meta lanza una actualización sin avisar",
       "emoji": "🌀",
       "badge": "LUNES 8:00 AM",
@@ -135,17 +144,10 @@
       "art": "a"
     },
     {
-      "top": "Yo subiendo el presupuesto $10 al día",
-      "emoji": "📈",
-      "badge": "CPM +37%",
-      "bottom": "El CPM: \"gracias por el aumento\"",
-      "art": "a"
-    },
-    {
-      "top": "Encuentras el anuncio ganador",
-      "emoji": "🔁",
-      "badge": "DUPLICAR",
-      "bottom": "Lo duplicas 6 veces antes de dormir",
+      "top": "Día 1 del mes: el CPM despierta",
+      "emoji": "☕",
+      "badge": "PRESUPUESTO",
+      "bottom": "Y decide subir \"porque sí\"",
       "art": "c"
     },
     {
@@ -158,14 +160,14 @@
   ],
   "noticias": [
     {
-      "titulo": "Cinco apps falsas de Muse, la IA de Meta, robaron cuentas de Facebook desde la tienda de Apple - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFZja3hUU0hHVVNFangyelZqOC1DSFR5dTlydFVvazNEeTA0eFBOR0FpMEFLc0VCV3ROSE4tMFl1eC1SVDlYemdvNmx1MHoydGdCTmpSM3NROEVOLUhleHItT214M3NtdXVPc1hOaHhjUXBoUGRZdXVQakh4NkhJR0Z3QzBoQ3dBQUdpQ2hSdjdDbVZPTEZhc2FwdTJ6THdHaHBQTHV3ZnlzRHhGZDZaOXhDNFlheG4tWjUxOG8xUHlRRHFVdm1rc21kb09TUk3SAeoBQVVfeXFMT2dVWUtpbkQxWVE5SDFSQkRBa0xXczZZRGllX2F3c2hQMXM1VHRJbmlqQnNIR0s5bkJ1UUJjVVVyaHJpd0xjNVdVaTBZU3pIcjYwVDdlMEttWDFiLUNrUklYNkU2MkppVlpRbnNWM3VPT1hjZzBnNjFUbWZXVVNTaGpmVkN4OXVKdWdXRE1GR2QyU3ZORHd5QWp5QVZZNkZnRzRSNDNrNG5CMlBheGhyemhuZnNVd2FrT3RjQmV3VERvNGNqV3AxM01KYm12LWFabksyT0NRUElZd2lqLXAxS0FPblNWUnUxU3BB?oc=5",
-      "fuente": "Infobae"
-    },
-    {
       "titulo": "Google Ads, Meta Ads, SEO o GEO: cómo saber dónde invertir el presupuesto de marketing de tu empresa - La Vanguardia",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdjNtTE14VkNwS1gxTlNwWE1uYmhkbENrdXRxRzI4cXhCN3h3WGsyUWlhaTV5ZUl1LS1TVVMtRlIta2RXd1BwQzFDb3pnSTFxS0tZVFUyNjFrdHlVX3ROODNpbEJIdnVEMU5GbENxZGVoZ3FTZm8yTU1sSndtSkZCaFZRaDVBZU9HTUFZcE5IUlFKZkJpVDZIcWQ1NHlZbWtJZkhBT0tBVkJDcVBYem9wNXpQZm1ZWFpnVkhGTlhuWnpxZGNmWGY5cTlnR21PeTdKcGprVkF4UWdXampCaHMzRk5uN3ZKekxRQ2tZcGRLR2FxTGky0gH6AUFVX3lxTFBTUXY0WjZ4MXdsUW9IbGx5RW9WTFJuV3puTEVkaDllS21mdjlmTUMxR1MtZXRkcS12UnVmak1sSk82cm9NOXM2S084RE44ZzJzWWxVTTBSV0pkRTlnVm1yOUlGT2JsZkZrSjVDcUdzckw0dDluOTdCeXJaZ1F5bkc2NFk1aWNKTEJ4RFBnU3A1ZjBXN041UWxwT3RiSXk0TTh1SFA2R1ZEeE83c0FOdDRhSVhnbmdvXzdsZGJ3cnh1anZ4WWU5M1BHaEd4WFBJUFBtdU5mcE1aZXB6VF9panctN3B0Z0NkMS14cVljb3hZRzlHdWdjTWQ1V2c?oc=5",
       "fuente": "La Vanguardia"
+    },
+    {
+      "titulo": "Cinco apps falsas de Muse, la IA de Meta, robaron cuentas de Facebook desde la tienda de Apple - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFZja3hUU0hHVVNFangyelZqOC1DSFR5dTlydFVvazNEeTA0eFBOR0FpMEFLc0VCV3ROSE4tMFl1eC1SVDlYemdvNmx1MHoydGdCTmpSM3NROEVOLUhleHItT214M3NtdXVPc1hOaHhjUXBoUGRZdXVQakh4NkhJR0Z3QzBoQ3dBQUdpQ2hSdjdDbVZPTEZhc2FwdTJ6THdHaHBQTHV3ZnlzRHhGZDZaOXhDNFlheG4tWjUxOG8xUHlRRHFVdm1rc21kb09TUk3SAeoBQVVfeXFMT2dVWUtpbkQxWVE5SDFSQkRBa0xXczZZRGllX2F3c2hQMXM1VHRJbmlqQnNIR0s5bkJ1UUJjVVVyaHJpd0xjNVdVaTBZU3pIcjYwVDdlMEttWDFiLUNrUklYNkU2MkppVlpRbnNWM3VPT1hjZzBnNjFUbWZXVVNTaGpmVkN4OXVKdWdXRE1GR2QyU3ZORHd5QWp5QVZZNkZnRzRSNDNrNG5CMlBheGhyemhuZnNVd2FrT3RjQmV3VERvNGNqV3AxM01KYm12LWFabksyT0NRUElZd2lqLXAxS0FPblNWUnUxU3BB?oc=5",
+      "fuente": "Infobae"
     },
     {
       "titulo": "Weekly Recap: Meta revenue rose 26% and faces UK order to restore WhatsApp AI access - TradingView",
@@ -173,9 +175,9 @@
       "fuente": "TradingView"
     },
     {
-      "titulo": "Si has buscado Muse en tu iPhone, cuidado, podrías haber instalado una app que roba tus contraseñas - MovilZona",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWTdTN3R1d1NuMHBRbjd2UE04bVJlT25kU2NURXdRRGdBa0IySWtvd2dMMXpFYW9Ra19mV3F6QlJBVlB2SEhTa1k4YlRHOXdrTnBJbnJUZE1tY2Jqcll3N3czUm9OZVdoVGl6M01xanNCVUJJOGl2LUpuSUVBeVhwbTdB?oc=5",
-      "fuente": "MovilZona"
+      "titulo": "AGU exige millones a Meta por anuncios de apuestas ilegales - SBC Noticias",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LT1NUTktyMmpkaGJoN2VtVEtpcE1XWTJWR0luVjZSNEd5Y0dKTVRqM3I4RzExWm5TN1ZQWHB4eUxvZHNJWVNiVFg0OXFlM1hHTmNVeWhrXzduODVocHBPU1h6TE95Y2VDbklBdGFXU3FUOXZxOGh3VtIBfkFVX3lxTFB6bjBRUE1KWW02NC11cW01VE1wZWZhRzhVY0F1bHBuUXJlZDhfaHRGbW9nMlhDeXpZNTZUZEYtOHE5aTZkMUloVThzNnlMSkRRSUI0dFNsamVjRVhTRDRTS015X0QzNThma0F5Z2dhLXNMaHIwRmhGWGxGR1ZzUQ?oc=5",
+      "fuente": "SBC Noticias"
     },
     {
       "titulo": "Meta cambia Muse: tu agente podrá hablar con el de tu pareja para organizar tus próximos planes - ADSLZone",
