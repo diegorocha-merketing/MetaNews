@@ -1,16 +1,23 @@
 {
-  "actualizado": "2026-12-29 18:25 UTC",
+  "actualizado": "2026-12-30 23:02 UTC",
   "ticker": [
-    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA",
-    "El primer banner de internet (1994) tuvo un <b>44% de clics</b>",
     "Andromeda, el motor de anuncios de Meta, tiene <b>10.000x</b> más capacidad",
     "Con <b>$5</b> alcanzabas 1.000 personas en el Facebook de 2007",
     "Advantage+ Shopping promedia <b>22% más ROAS</b> que las campañas manuales",
+    "Facebook representa el <b>60%</b> de los ingresos de Meta, Instagram el 40%",
     "En 2012 nacieron los Públicos Personalizados en Facebook Ads",
-    "Más de <b>3.500M</b> de personas usan una app de Meta cada día",
-    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026"
+    "Meta invierte hasta <b>$145.000M</b> en infraestructura de IA",
+    "El umbral de conversiones de Advantage+ bajó de 50 a <b>25 por semana</b> en 2026",
+    "Más de <b>3.500M</b> de personas usan una app de Meta cada día"
   ],
   "cifras": [
+    {
+      "num": "+33%",
+      "title": "Gana más mostrando el mismo anuncio",
+      "text": "En el primer trimestre de 2026 las impresiones publicitarias subieron 19% y, al mismo tiempo, el precio promedio por anuncio otro 12%: más volumen y más valor, a la vez.",
+      "fuente": "MediaPost",
+      "url": "https://www.mediapost.com/publications/article/415064/meta-expected-to-boost-advertising-by-22-in-2026.html"
+    },
     {
       "num": "11.8M",
       "title": "Millones de marcas compiten por tu atención",
@@ -31,16 +38,16 @@
       "text": "Facebook concentra cerca del 60% de los ingresos publicitarios de Meta e Instagram el 40% restante, según WARC Media.",
       "fuente": "WARC Media / adobo Magazine",
       "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
-    },
-    {
-      "num": "IA + Ads",
-      "title": "El negocio de anuncios financia la carrera de IA",
-      "text": "WARC Media describe un 'volante' donde los ingresos publicitarios financian la inversión en IA de Meta, que a su vez mejora el rendimiento de los anuncios y atrae más inversión publicitaria.",
-      "fuente": "WARC Media / adobo Magazine",
-      "url": "https://www.adobomagazine.com/insight/metas-ai-advertising-surge-set-to-hit-240-billion-in-2026-says-warc/"
     }
   ],
   "historia": [
+    {
+      "num": "$5 ≈ 1.000",
+      "title": "Con 5 dólares llegabas a mil personas",
+      "text": "Cuando Facebook Ads se abrió al público en 2007, un presupuesto mínimo de apenas 5 dólares ya alcanzaba a cerca de 1.000 personas.",
+      "fuente": "Historia de Facebook — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
+    },
     {
       "num": "2007–2009",
       "title": "Beacon: el experimento que casi hunde la confianza",
@@ -61,20 +68,15 @@
       "text": "En 1994, AT&T pagó 30.000 dólares por el primer banner clicable de internet, publicado en HotWired.com. Obtuvo un 44% de clics — una cifra hoy prácticamente imposible.",
       "fuente": "Digiday",
       "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
-    },
-    {
-      "num": "2004 → hoy",
-      "title": "De banners universitarios a un imperio publicitario",
-      "text": "Lo que empezó como anuncios locales para estudiantes de Harvard se convirtió, dos décadas después, en uno de los negocios publicitarios más grandes del mundo.",
-      "fuente": "Historia de Facebook — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Facebook"
     }
   ],
   "algoritmo": [
     {
-      "num": "IA generativa",
-      "title": "El algoritmo también genera los anuncios",
-      "text": "Las herramientas de generación de imagen y texto integradas en Meta Ads permiten crear variaciones de un mismo anuncio automáticamente, algo impensado hace pocos años."
+      "num": "3–8seg",
+      "title": "El gancho se decide en los primeros segundos",
+      "text": "Bajo el sistema actual, el 'hook rate' —el porcentaje de personas que sigue viendo un video pasados los primeros segundos— es el indicador que más predice si un anuncio en video va a funcionar.",
+      "fuente": "The Interconnections",
+      "url": "https://www.theinterconnections.com/blog/meta-ads-2026"
     },
     {
       "num": "Advantage+",
@@ -84,19 +86,14 @@
       "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
     },
     {
-      "num": "3–8seg",
-      "title": "El gancho se decide en los primeros segundos",
-      "text": "Bajo el sistema actual, el 'hook rate' —el porcentaje de personas que sigue viendo un video pasados los primeros segundos— es el indicador que más predice si un anuncio en video va a funcionar.",
-      "fuente": "The Interconnections",
-      "url": "https://www.theinterconnections.com/blog/meta-ads-2026"
+      "num": "10.000x",
+      "title": "El motor detrás del feed se llama Andromeda",
+      "text": "Desde finales de 2024, Meta despliega 'Andromeda', un motor de recuperación de anuncios con 10.000 veces más capacidad de modelo que su predecesor. Para 2026 corre en la totalidad de las cuentas de Facebook e Instagram.",
+      "fuente": "Common Thread Collective",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/meta-andromeda-roas-creative-strategy-2026"
     }
   ],
   "curiosidades": [
-    {
-      "num": "∞ variantes",
-      "title": "Un anuncio nunca se ve igual dos veces",
-      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
-    },
     {
       "num": "1994",
       "title": "Todo empezó con un banner de 30.000 dólares",
@@ -105,14 +102,26 @@
       "url": "https://digiday.com/marketing/how-the-banner-ad-was-born/"
     },
     {
-      "num": "$125–145B",
-      "title": "Invierte en IA más que el PIB de países enteros",
-      "text": "Meta anunció planes para destinar entre 125.000 y 145.000 millones de dólares a infraestructura de inteligencia artificial: la misma tecnología que hoy decide qué anuncio ves.",
-      "fuente": "MediaNews4u",
-      "url": "https://www.medianews4u.com/meta-to-earn-240bn-from-advertising-in-2026-outpacing-global-social-media-ad-growth-warc/"
+      "num": "4.52x vs 3.70x",
+      "title": "Las campañas automáticas rinden ~22% más",
+      "text": "Las campañas Advantage+ Shopping promedian un ROAS de 4.52x frente a 3.70x de las campañas manuales equivalentes, según benchmarks de la industria en 2026.",
+      "fuente": "AdAmigo",
+      "url": "https://www.adamigo.ai/blog/meta-ads-roas-benchmarks-by-industry-2026"
+    },
+    {
+      "num": "∞ variantes",
+      "title": "Un anuncio nunca se ve igual dos veces",
+      "text": "El mismo anuncio puede mostrarse con textos, imágenes o llamados a la acción distintos a cada persona, combinados automáticamente por el sistema para maximizar resultados."
     }
   ],
   "memes": [
+    {
+      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
+      "emoji": "🧠",
+      "badge": "FASE DE APRENDIZAJE",
+      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
+      "art": "b"
+    },
     {
       "top": "Encuentras el anuncio ganador",
       "emoji": "🔁",
@@ -147,13 +156,6 @@
       "badge": "CPM +37%",
       "bottom": "El CPM: \"gracias por el aumento\"",
       "art": "a"
-    },
-    {
-      "top": "El cliente: \"¿por qué el anuncio no vende?\"",
-      "emoji": "🧠",
-      "badge": "FASE DE APRENDIZAJE",
-      "bottom": "Yo: \"el algoritmo todavía está aprendiendo\"",
-      "art": "b"
     }
   ],
   "noticias": [
@@ -168,9 +170,9 @@
       "fuente": "TradingView"
     },
     {
-      "titulo": "Meta usará Muse para personalizar anuncios - Ecommerce News",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqLS1GV2lEaHZTandORVI4b0NVZEVEeEctNzlXU3RwVFpsMzFJMkpzbkIwdVRkamRBVGFkX3hnS0w3R0tkSEJzZVF4WklJVmtHQkVjWkZsNzV1ZldCSmE0bEJUeUM1b3R2aDJ3SERPSWY0NUxmVU5lWg?oc=5",
-      "fuente": "Ecommerce News"
+      "titulo": "Caída de Meta en Instagram, Facebook y WhatsApp restablecen servicios - Inspenet",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xc29jcXVrbmpTZ0lTZmZfSVd3bF80WERjdlljUHh6cmVKSUhQelNyUG9kTmJpRlFaVXhsMkVlcDU5UDFzTEg3RzhSQWdBQjJBOFJtdG9yMHppcmM0RWRzand6dDdLWk04OVNXTGNoTTdEOFVzQkxncXFZcU0?oc=5",
+      "fuente": "Inspenet"
     },
     {
       "titulo": "Google Ads, Meta Ads, SEO o GEO: cómo saber dónde invertir el presupuesto de marketing de tu empresa - La Vanguardia",
